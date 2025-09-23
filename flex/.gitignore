@@ -1,0 +1,11 @@
+# Python bytecode
+__pycache__/
+*.pyc
+
+# Virtual environment folder (if you have one, e.g., "flexpy/")
+flexpy/
+.env_kaggle_exact/
+
+# Large data or model files (Optional but good practice)
+# *.csv
+# *.joblib
