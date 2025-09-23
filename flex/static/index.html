@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Gesture demo — generate & predict</title>
+  <link rel="stylesheet" href="/static/style.css" />
+</head>
+<body>
+  <div class="container">
+    <header class="card header">
+      <div class="header-left">
+        <h1>Gesture model demo</h1>
+        <p class="muted">Generate realistic voltages (from training centroids) and test the model.</p>
+      </div>
+      <div class="controls">
+        <label for="label">Choose label</label>
+        <select id="label">
+          <option value="random">Random</option>
+          <script>for(let i=1;i<=10;i++){document.write(`<option value="${i}">${i}</option>`)};</script>
+        </select>
+        <button id="generate">Generate & Predict</button>
+        <button id="clear">Clear</button>
+      </div>
+    </header>
+
+    <main>
+      <section id="results-area">
+        <!-- results appended here -->
+      </section>
+    </main>
+
+    <footer class="card footer muted">
+      Local demo • model: rf_gesture_pipeline.joblib
+    </footer>
+  </div>
+
+  <script src="/static/app.js"></script>
+  <!-- load gesture mapping -->
+  <script src="/static/gesture_mapping.js"></script>
+</body>
+</html>

@@ -1,0 +1,102 @@
+{
+  "1": {
+    "pattern": [
+      0,
+      1,
+      1,
+      1,
+      0
+    ],
+    "message": "call"
+  },
+  "2": {
+    "pattern": [
+      0,
+      0,
+      1,
+      1,
+      1
+    ],
+    "message": "emergency"
+  },
+  "3": {
+    "pattern": [
+      1,
+      0,
+      1,
+      1,
+      1
+    ],
+    "message": "food"
+  },
+  "4": {
+    "pattern": [
+      1,
+      1,
+      0,
+      0,
+      0
+    ],
+    "message": "medicine"
+  },
+  "5": {
+    "pattern": [
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "message": "no"
+  },
+  "6": {
+    "pattern": [
+      1,
+      0,
+      0,
+      0,
+      0
+    ],
+    "message": "sleep"
+  },
+  "7": {
+    "pattern": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "message": "stop"
+  },
+  "8": {
+    "pattern": [
+      1,
+      1,
+      1,
+      1,
+      0
+    ],
+    "message": "washroom"
+  },
+  "9": {
+    "pattern": [
+      1,
+      0,
+      0,
+      1,
+      1
+    ],
+    "message": "water"
+  },
+  "10": {
+    "pattern": [
+      0,
+      1,
+      1,
+      1,
+      1
+    ],
+    "message": "yes"
+  }
+}

@@ -1,0 +1,29 @@
+:root{
+  --bg:#f6f7fb;
+  --card:#fff;
+  --muted:#6b7280;
+  --accent:#0b74de;
+  --gap:12px;
+}
+*{box-sizing:border-box;font-family:Inter,system-ui,Segoe UI,Roboto,"Helvetica Neue",Arial}
+body{background:var(--bg);margin:0;padding:28px;min-height:100vh}
+.container{max-width:920px;margin:0 auto;display:flex;flex-direction:column;gap:var(--gap)}
+.card{background:var(--card);padding:16px;border-radius:10px;box-shadow:0 6px 20px rgba(13,20,30,0.06)}
+.header{display:flex;justify-content:space-between;align-items:center;gap:16px}
+.header-left h1{margin:0;font-size:20px}
+.muted{color:var(--muted);font-size:13px}
+.controls{display:flex;gap:10px;align-items:center}
+.controls label{font-size:13px;color:var(--muted)}
+select,button{padding:8px 12px;border-radius:8px;border:1px solid #e6e9ef;background:white}
+button{cursor:pointer}
+#generate{background:var(--accent);color:white;border:none}
+#clear{background:#efefef}
+main{display:block;margin-top:12px}
+#results-area{display:flex;flex-direction:column;gap:12px;min-height:200px;max-height:70vh;overflow:auto;padding:6px}
+.result-card{display:grid;grid-template-columns: 1fr 1fr;gap:10px;align-items:start}
+.result-card .mono{font-family:Menlo,monospace;background:#fbfbff;padding:8px;border-radius:8px}
+.top3{padding-left:16px}
+.small{font-size:12px}
+.footer{margin-top:12px;text-align:center}
+.badge{display:inline-block;padding:6px 8px;border-radius:8px;background:#f3f6ff;color:#083f8c;font-weight:600}
+.kv{font-size:13px;color:#111}

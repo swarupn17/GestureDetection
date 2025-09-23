@@ -1,0 +1,28 @@
+{
+  "config": {
+    "out_dir": "data",
+    "include_imu": true,
+    "sampling_hz": 100,
+    "samples_per_gesture_min": 150,
+    "samples_per_gesture_max": 250,
+    "min_duration_s": 0.6,
+    "max_duration_s": 1.2,
+    "flex_extended_v": 0.5,
+    "flex_bent_v": 2.7,
+    "adc_v_ref": 3.3,
+    "adc_bits": 12,
+    "noise_std_v": 0.02,
+    "subject_count": 6,
+    "subject_calib_std": 0.07,
+    "imu_accz_neutral": 1.65,
+    "imu_gyrz_neutral": 0.0,
+    "imu_noise_std": 0.02,
+    "window_ms": 500,
+    "window_step_ms": 250,
+    "seed": 2025
+  },
+  "generated_at": 1758391835,
+  "raw_rows": 1090937,
+  "window_rows": 48525,
+  "gesture_map_count": 10
+}
